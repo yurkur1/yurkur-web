@@ -1,131 +1,135 @@
 <!doctype html>
-<html lang="en">
+<html lang="cs">
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="yurkur — music, webdesign, gaming and videos. Digital creator based in Prague.">
-  <title>yurkur | welcome!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Responzivní webové stránky pro Vaši firmu. Návrh, logo, doména i nasazení od yurkur.">
+  <title>yurkur | webové stránky pro Vaši firmu</title>
   <link rel="preload" href="assets/fonts/special-gothic-expanded-one.ttf" as="font" type="font/ttf" crossorigin>
+  <script>document.documentElement.classList.add('page-loading');</script>
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicons/orange-16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicons/orange-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/favicons/orange-180.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicons/blue-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicons/blue-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicons/blue-180.png">
   <script src="script.js" defer></script>
 </head>
 
-<body class="page-home" id="home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <a class="brand" href="./" aria-label="yurkur">
-    <img src="assets/logo-orange.webp" width="104" height="24" alt="yurkur">
+<body class="page-webdesign page-landing" id="landing">
+  <div class="page-loader" role="status" aria-label="Načítání stránky">
+    <img src="assets/logo-blue.webp" width="154" height="35" alt="yurkur" decoding="sync">
+  </div>
+  <a class="skip-link" href="#main">Přejít na obsah</a>
+  <a class="brand" href="home.html" aria-label="yurkur — Home">
+    <img src="assets/logo-blue.webp" width="104" height="24" alt="yurkur">
   </a>
   <header class="header">
-    <div class="header-glass" aria-hidden="true"></div>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="navigation"
-      aria-expanded="false" hidden>
-      <span class="menu-icon icon-menu-arrow" aria-hidden="true"></span>
-    </button>
-    <nav class="desktop-nav" aria-label="Main desktop navigation">
-      <a href="webdesign.html">webdesign</a>
-      <a href="music.html">music</a>
-      <a href="gaming.html">gaming</a>
-      <a href="videos.html">videos</a>
+    <nav class="desktop-nav landing-navigation" aria-label="Navigace">
+      <a href="home.html" class="nav-home" aria-label="Domovská stránka"><span class="nav-home-icon"
+          aria-hidden="true"></span></a>
     </nav>
   </header>
-  <dialog class="menu" id="navigation" aria-label="Main navigation">
-    <div class="menu-panel">
-      <nav aria-label="Main">
-        <a href="webdesign.html">webdesign</a>
-        <a href="music.html">music</a>
-        <a href="gaming.html">gaming</a>
-        <a href="videos.html">videos</a>
-      </nav>
-    </div>
-  </dialog>
   <main id="main">
-    <section class="intro" aria-label="Introduction">
-      <div class="hero video-panel">
-        <video class="background-video" data-file="assets/video/home-1.mp4" autoplay loop muted playsinline
-          preload="none" aria-hidden="true" tabindex="-1"></video>
-        <h1>I make music and websites.
-          <br>Take a stroll around,
-          <br>see if anything catches
-          <br>your eye.
-        </h1>
-      </div>
-      <div class="biography">
-        <p>My name is yurkur and I'm a digital creator based in Prague, Czech Republic. I mainly focus on music
-          production in modern rap sphere and building websites for fun.</p>
-        <p>Aside from that, I'm also a passionate gamer. You can find some of my game reviews and videos here too
-          (videos are in Czech only).</p>
+    <section class="hero video-panel" aria-label="Webdesign">
+      <video class="background-video" data-file="assets/video/home-3.mp4" autoplay loop muted playsinline preload="none"
+        aria-hidden="true" tabindex="-1"></video>
+      <h1>Vaše firma,<br>přehledně na<br>jednom místě.</h1>
+    </section>
+    <div class="landing-intro content-section">
+      <p>Stavím responzivní weby, na kterých se neztratíte. Potřebujete rychle a efektivně ukázat potenciálním
+        zákazníkům čím se zabýváte? Právě jste našli řešení.</p>
+    </div>
+    <section class="landing-step content-section" aria-labelledby="landing-step-1">
+      <div class="landing-photo landing-photo--1" aria-hidden="true"></div>
+      <div class="landing-step__text">
+        <h2 id="landing-step-1">Jak to probíhá?</h2>
+        <p>Vše začíná konverzací o Vaší společnosti.<br>Čím se zabýváte, v jakém měřítku a co od webových stránek
+          očekáváte. Probereme obecná témata jako funkce, které web bude mít, vizuální směr a správa.</p>
+        <p>Tyto informace jsou kritické k určení identity a rozsahu webu.</p>
       </div>
     </section>
-    <section class="content-section video-panel" aria-label="Explore my work">
-      <img class="home-photo" src="assets/home-photo.webp" width="1200" height="973" alt="yurkur" loading="lazy"
-        decoding="async">
-      <nav class="content-nav" aria-label="Explore">
-        <a href="webdesign.html">webdesign</a>
-        <a href="music.html">music</a>
-        <a href="gaming.html">gaming</a>
-        <a href="videos.html">videos</a>
-      </nav>
+    <section class="landing-step content-section" aria-labelledby="landing-step-2">
+      <div class="landing-photo landing-photo--2" aria-hidden="true"></div>
+      <div class="landing-step__text">
+        <h2 id="landing-step-2">Nemáte logo? Nevadí!</h2>
+        <p>Do teď jste logo nepotřebovali nebo jste neměli čas to řešit? Nic se neděje.<br>Po úvodní konverzaci budeme
+          mít jasno. Budete si moct vybrat z několika návrhů nebo se přímo zapojit do tvorby loga.</p>
+        <p>Logo je první věc, kterou návštěvníci webu uvidí a pomáhá ihned sdělit čím se zabýváte.</p>
+      </div>
     </section>
-    <section class="links-section" id="links" aria-labelledby="links-title">
-      <h2 id="links-title">all my links
-      </h2>
-      <p class="links-description">Peep these links if you are interested in connecting with me.</p>
+    <section class="landing-step content-section" aria-labelledby="landing-step-3">
+      <div class="landing-photo landing-photo--3" aria-hidden="true"></div>
+      <div class="landing-step__text">
+        <h2 id="landing-step-3">Dvakrát měř, jednou řež</h2>
+        <p>Přísloví které se neříká nadarmo.<br>Nejvíce času investuji do sestavování návrhu webu a sepisování prompt
+          dokumentu. V podstatě jde o maketu, která slouží jako schéma a instrukce podle kterých AI web postaví.<br>
+          <br>V přirovnání ke stavbě domu působím jako architekt a AI slouží jako stavební firma.
+        </p>
+      </div>
+    </section>
+    <section class="landing-step content-section" aria-labelledby="landing-step-4">
+      <div class="landing-photo landing-photo--4" aria-hidden="true"></div>
+      <div class="landing-step__text">
+        <h2 id="landing-step-4">Kontrola, doména a nasazení</h2>
+        <p>Po sestavení web projdu, otestuji a opravím jakékoliv chyby či nedostatky. Následně hotový web nahraji na
+          hosting a propojím s již předem domluvenou doménou pod kterou Vás zákazníci najdou.</p>
+        <p>Doména by měla být pokud možno co nejkratší a snadno zapamatovatelná.</p>
+      </div>
+    </section>
+    <section class="landing-summary content-section" aria-labelledby="landing-summary-heading">
+      <h2 id="landing-summary-heading">Web může jít do světa!</h2>
+      <p>Teď zbývá dostat web do povědomí potenciálních zákazníků. K dosažení nejlepšího výsledku rozhodně pomůže mít
+        firmu zapsanou na Google včetně místa na mapě.</p>
+      <p>Žijeme v době sociálních sítí a firemní účty na Instagramu a Facebooku udělají hodně pro viditelnost Vašeho
+        podnikání.</p>
+      <p>Všechny tyto aspekty marketingu pro Vás také rád zařídím.</p>
+    </section>
+    <section class="portfolio-section landing-portfolio" aria-labelledby="portfolio-heading">
+      <h2 id="portfolio-heading">Výsledky mluví za vše</h2>
+      <p>Níže si můžete prohlédnout weby spokojených zákazníků.</p>
+      <div class="portfolio-grid">
+        <a class="portfolio-card" href="https://birkenhaus.cz/" target="_blank" rel="noopener noreferrer"
+          aria-label="Birkenhaus Wellness — website (opens in a new tab)">
+          <img class="portfolio-card__image" src="assets/web-preview1.webp" width="1200" height="1200" alt=""
+            loading="lazy" decoding="async">
+          <img class="portfolio-card__logo" src="assets/birkenhaus-logo.webp" width="2218" height="986" alt=""
+            loading="lazy" decoding="async">
+        </a>
+        <a class="portfolio-card" href="https://mobilecarrescue.cz/" target="_blank" rel="noopener noreferrer"
+          aria-label="Mobile Car Rescue — website (opens in a new tab)">
+          <img class="portfolio-card__image" src="assets/web-preview2.webp" width="1200" height="1200" alt=""
+            loading="lazy" decoding="async">
+          <img class="portfolio-card__logo" src="assets/mcr-logo.webp" width="2218" height="972" alt="" loading="lazy"
+            decoding="async">
+        </a>
+        <a class="portfolio-card" href="https://xstrecords.cz" target="_blank" rel="noopener noreferrer"
+          aria-label="existence / XST — website (opens in a new tab)">
+          <img class="portfolio-card__image" src="assets/web-preview3.webp" width="1200" height="1200" alt=""
+            loading="lazy" decoding="async">
+          <img class="portfolio-card__logo" src="assets/xst-logo.webp" width="2218" height="331" alt="" loading="lazy"
+            decoding="async">
+        </a>
+      </div>
+    </section>
+    <section class="links-section landing-contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">jak mě můžete kontaktovat?</h2>
       <ul class="social-links">
-        <li>
-          <a href="https://www.instagram.com/yurkur.exe/" target="_blank" rel="noopener noreferrer"
-            aria-label="Instagram: yurkur.exe (opens in a new tab)">
-            <span class="social-icon icon-instagram" aria-hidden="true"></span>
-            <span>yurkur.exe</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://xstrecords.cz" target="_blank" rel="noopener noreferrer"
-            aria-label="xstrecords.cz (opens in a new tab)"><span class="social-icon icon-music"
-              aria-hidden="true"></span>
-            <span>xstrecords.cz</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://soundcloud.com/xstyurkur" target="_blank" rel="noopener noreferrer"
-            aria-label="SoundCloud: xstyurkur (opens in a new tab)">
-            <span class="social-icon icon-soundcloud" aria-hidden="true"></span>
-            <span>xstyurkur</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.youtube.com/@yurkur" target="_blank" rel="noopener noreferrer"
-            aria-label="YouTube: yurkur (opens in a new tab)">
-            <span class="social-icon icon-youtube" aria-hidden="true"></span>
-            <span>yurkur</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://steamcommunity.com/id/yurkur" target="_blank" rel="noopener noreferrer"
-            aria-label="Steam: yurkur (opens in a new tab)">
-            <span class="social-icon icon-steam" role="img" aria-label="Steam"></span>
-            <span>yurkur</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://discord.com/users/459400616897413120" target="_blank" rel="noopener noreferrer"
-            aria-label="Discord: yurkur.exe (opens in a new tab)">
-            <span class="social-icon icon-discord" role="img" aria-label="Discord"></span>
-            <span>yurkur.exe</span>
-          </a>
-        </li>
+        <li><a href="mailto:info@yurkur.net"><span class="social-icon icon-mail" aria-hidden="true"></span><span>napište
+              mi mail</span></a></li>
+        <li><a href="https://www.instagram.com/yurkur.exe/" target="_blank" rel="noopener noreferrer"><span
+              class="social-icon icon-instagram" aria-hidden="true"></span><span>yurkur.exe</span></a></li>
       </ul>
-      <p class="disclaimer">Please note that my Discord server is mainly used by me and my friends. Any malicious
-        activity will be immediately banned without warning.</p>
+      <div class="landing-other-work">
+        <p>kromě webových stránek se věnuji i jiným formám digitální tvorby</p>
+        <p>kliknutím na logo níže se dostanete na domovskou stránku</p>
+      </div>
     </section>
   </main>
   <footer class="footer">
-    <a href="./" aria-label="yurkur — Home">
+    <a href="home.html" aria-label="yurkur — Home">
       <img class="footer-logo-mobile" src="assets/logo-white.webp" width="104" height="24" alt="yurkur">
-      <img class="footer-logo-default" src="assets/logo-orange.webp" width="104" height="24" alt="" aria-hidden="true">
+      <img class="footer-logo-default" src="assets/logo-blue.webp" width="104" height="24" alt="" aria-hidden="true">
       <img class="footer-logo-hover" src="assets/logo-white.webp" width="104" height="24" alt="" aria-hidden="true">
     </a>
     <nav class="footer-nav" aria-label="Footer">
@@ -134,7 +138,7 @@
       <a href="gaming.html">gaming</a>
       <a href="videos.html">videos</a>
     </nav>
-    <small><span>© 2026 yurkur</span></small>
+    <small>© <span id="year">2026</span> yurkur</small>
   </footer>
 </body>
 
